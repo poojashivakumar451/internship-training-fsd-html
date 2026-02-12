@@ -1,0 +1,11 @@
+
+@
+branch 1--------index.html,abcd.html
+    |
+    |---branch 2------------index.html,abcd.html,something.html
+    |      |
+    |      |-----branch 2--------index.html,abcd.html,something.html,something.html
+    |
+    |---branch 3-----------index.html,abcd.html,thatthing.html
+
+main -----Assignment.txt,basics.html,index.html
